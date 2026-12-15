@@ -35,7 +35,7 @@ function Color:to_string()
 		return "#000000"
 	end
 
-	return string.format("#%x", self.value)
+	return string.format("#%06x", self.value)
 end
 
 return Color

@@ -1,4 +1,4 @@
-# no-name-nvim-theme
+# Forg nvim theme
 
 ## Credits
 
